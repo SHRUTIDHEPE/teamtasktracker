@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const auth = require('../middleware/auth.middleware');
+const auth = require('../middlewares/auth.middleware');
 const { updateTask, deleteTask, addComment, getComments } = require('../controllers/task.controller');
 
 router.use(auth);
